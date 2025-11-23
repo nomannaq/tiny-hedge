@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #131722;
+  color: #D1D4DC;
+  overflow: hidden;
+}
+
+/* Utility classes mimicking Tailwind */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.h-screen {
+  height: 100vh;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.p-1 {
+  padding: 0.25rem;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.gap-1 {
+  gap: 0.25rem;
+}
+
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.bg-black {
+  background-color: #000;
+}
+
+.bg-opacity-50 {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.absolute {
+  position: absolute;
+}
+
+.inset-0 {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.z-10 {
+  z-index: 10;
+}
+
+.relative {
+  position: relative;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Custom colors */
+.bg-\[\#131722\] {
+  background-color: #131722;
+}
+
+.bg-\[\#1E222D\] {
+  background-color: #1E222D;
+}
+
+.bg-\[\#2962FF\] {
+  background-color: #2962FF;
+}
+
+.bg-\[\#2A2E39\] {
+  background-color: #2A2E39;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.text-\[\#D1D4DC\] {
+  color: #D1D4DC;
+}
+
+.text-\[\#787B86\] {
+  color: #787B86;
+}
+
+.border-\[\#2B2B43\] {
+  border-color: #2B2B43;
+}
+
+.hover\:text-\[\#D1D4DC\]:hover {
+  color: #D1D4DC;
+}
+
+.hover\:bg-\[\#2A2E39\]:hover {
+  background-color: #2A2E39;
+}
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #131722;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2B2B43;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #434651;
+}
+
+/* Additional Utilities */
+.grid {
+  display: grid;
+}
+
+.grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.sticky {
+  position: sticky;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-\[\#ef5350\] {
+  color: #ef5350;
+}
+
+.text-\[\#26a69a\] {
+  color: #26a69a;
+}
+
+.border-l {
+  border-left-width: 1px;
+}
+
+.w-96 {
+  width: 24rem;
+}
+
+/* Wider sidebar */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
